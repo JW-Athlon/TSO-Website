@@ -178,7 +178,7 @@
         "col_warranty": {
           "type": "column",
           "settings": {
-            "title": "[X]-Day Warranty",
+            "title": "Free 1-Year Warranty",
             "text": "<p>Covered against defects.</p>",
             "link_label": "",
             "link": ""
@@ -196,8 +196,8 @@
         "col_returns": {
           "type": "column",
           "settings": {
-            "title": "Easy Returns",
-            "text": "<p>No-hassle returns.</p>",
+            "title": "30-Day Returns",
+            "text": "<p>No-hassle returns within 30 days.</p>",
             "link_label": "",
             "link": ""
           }

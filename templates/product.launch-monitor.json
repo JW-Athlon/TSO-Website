@@ -306,7 +306,7 @@
           "type": "item",
           "settings": {
             "question": "What is your warranty and return policy?",
-            "answer": "<p>[Warranty and returns details to be added.]</p>"
+            "answer": "<p>The LM1 comes with a free 1-year warranty against defects. Not happy with your purchase? You can return it within 30 days.</p>"
           }
         }
       },
@@ -349,7 +349,7 @@
         "t": {
           "type": "text",
           "settings": {
-            "text": "<p>[Shipping times, free-shipping threshold and returns terms to be added.]</p>"
+            "text": "<p>[Shipping times and free-shipping threshold to be added.] Returns are accepted within 30 days.</p>"
           }
         }
       },

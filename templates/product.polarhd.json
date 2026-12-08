@@ -64,7 +64,7 @@
         "tso_warranty": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<div class=\"tso-warranty\"><span class=\"tso-warranty__seal\" aria-hidden=\"true\">✓</span><span><b>1-year limited warranty</b><br>All TSO binoculars are covered by a 1-year limited warranty.</span></div>"
+            "custom_liquid": "<div class=\"tso-warranty\"><span class=\"tso-warranty__seal\" aria-hidden=\"true\">✓</span><span><b>Free 1-year warranty</b><br>Plus 30-day returns on all TSO binoculars.</span></div>"
           }
         },
         "tso_subtitle": {
@@ -100,7 +100,7 @@
           "settings": {
             "heading": "Warranty & Returns",
             "icon": "none",
-            "content": "<p>All TSO binoculars are covered by a 3-year limited warranty. [Return policy details to be added.]</p>",
+            "content": "<p>All TSO binoculars come with a free 1-year warranty against defects. Not happy with your purchase? You can return it within 30 days.</p>",
             "page": ""
           }
         },
@@ -420,7 +420,7 @@
           "type": "item",
           "settings": {
             "question": "What is your warranty and return policy?",
-            "answer": "<p>All TSO binoculars are covered by a 3-year limited warranty. [Return policy details to be added.]</p>"
+            "answer": "<p>All TSO binoculars come with a free 1-year warranty against defects. Not happy with your purchase? You can return it within 30 days.</p>"
           }
         }
       },
@@ -465,7 +465,7 @@
         "t": {
           "type": "text",
           "settings": {
-            "text": "<p>[Shipping times, free-shipping threshold and returns terms to be added.]</p>"
+            "text": "<p>[Shipping times and free-shipping threshold to be added.] Returns are accepted within 30 days.</p>"
           }
         }
       },
