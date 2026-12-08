@@ -23,6 +23,10 @@
           "type": "title",
           "settings": {}
         },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
         "price": {
           "type": "price",
           "settings": {}
@@ -38,10 +42,6 @@
           "type": "quantity_selector",
           "settings": {}
         },
-        "description": {
-          "type": "description",
-          "settings": {}
-        },
         "buy_buttons": {
           "type": "buy_buttons",
           "settings": {
@@ -49,19 +49,11 @@
             "show_gift_card_recipient": false
           }
         },
-        "share": {
-          "type": "share",
-          "disabled": true,
-          "settings": {
-            "share_label": "Share"
-          }
-        },
-        "tso_subtitle": {
+        "tso_explore": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "{% render 'tso-product-highlights', product: product, part: 'subtitle' %}"
-          },
-          "disabled": true
+            "custom_liquid": "<a class=\"tso-text-link tso-explore-link\" href=\"{{ routes.collections_url }}/binoculars\">Explore other binoculars <span aria-hidden=\"true\">↗</span></a>"
+          }
         },
         "tso_stats": {
           "type": "custom_liquid",
@@ -69,46 +61,54 @@
             "custom_liquid": "{% render 'tso-product-highlights', product: product, part: 'stats' %}"
           }
         },
+        "tso_warranty": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"tso-warranty\"><span class=\"tso-warranty__seal\" aria-hidden=\"true\">✓</span><span><b>1-year limited warranty</b><br>All TSO binoculars are covered by a 1-year limited warranty.</span></div>"
+          }
+        },
+        "tso_subtitle": {
+          "type": "custom_liquid",
+          "disabled": true,
+          "settings": {
+            "custom_liquid": "{% render 'tso-product-highlights', product: product, part: 'subtitle' %}"
+          }
+        },
         "tab_overview": {
           "type": "collapsible_tab",
+          "disabled": true,
           "settings": {
             "heading": "Product Overview",
             "icon": "none",
             "content": "<p>A 10x50 Porro-prism binocular with a 5 mm exit pupil, 6.8° angular field of view, and rainproof nitrogen-purged construction.</p>",
             "page": ""
-          },
-          "disabled": true
+          }
         },
         "tab_features": {
           "type": "collapsible_tab",
+          "disabled": true,
           "settings": {
             "heading": "Features & Construction",
             "icon": "none",
             "content": "<p>Rubber armor provides an external protective coating against bumps and drops. Nitrogen-purged construction provides internal moisture protection. The Polar HD is rainproof, not fully waterproof, and should not be submerged. It is tripod adaptable with a standard tripod adapter, sold separately.</p>",
             "page": ""
-          },
-          "disabled": true
+          }
         },
         "tab_warranty": {
           "type": "collapsible_tab",
+          "disabled": true,
           "settings": {
             "heading": "Warranty & Returns",
             "icon": "none",
             "content": "<p>All TSO binoculars are covered by a 3-year limited warranty. [Return policy details to be added.]</p>",
             "page": ""
-          },
-          "disabled": true
-        },
-        "tso_explore": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "<a class=\"tso-text-link tso-explore-link\" href=\"{{ routes.collections_url }}/binoculars\">Explore other binoculars <span aria-hidden=\"true\">↗</span></a>"
           }
         },
-        "tso_warranty": {
-          "type": "custom_liquid",
+        "share": {
+          "type": "share",
+          "disabled": true,
           "settings": {
-            "custom_liquid": "<div class=\"tso-warranty\"><span class=\"tso-warranty__seal\" aria-hidden=\"true\">✓</span><span><b>3-year limited warranty</b><br>All TSO binoculars are covered by a 3-year limited warranty.</span></div>"
+            "share_label": "Share"
           }
         }
       },
@@ -224,7 +224,8 @@
         "stamp": "Large lenses, wide view",
         "eyebrow": "Made for long looks",
         "heading": "Big lenses.<br>Bigger view.",
-        "text": "<p>The Polar HD pairs 10× magnification with 50 mm objective lenses and a 5 mm exit pupil in a full-size Porro-prism design. Its 360-foot field of view at 1,000 yards gives you plenty of room to find and follow your subject.</p><p>For bird watching, wildlife viewing, hunting, hiking, and sporting events, the Polar HD is built for long observation sessions.</p>"
+        "text": "<p>The Polar HD pairs 10× magnification with 50 mm objective lenses and a 5 mm exit pupil in a full-size Porro-prism design. Its 360-foot field of view at 1,000 yards gives you plenty of room to find and follow your subject.</p><p>For bird watching, wildlife viewing, hunting, hiking, and sporting events, the Polar HD is built for long observation sessions.</p>",
+        "image_shape": "square"
       }
     },
     "tso_cards": {
@@ -276,7 +277,9 @@
       "settings": {
         "eyebrow": "Purposeful details",
         "heading": "Built around the features that matter.",
-        "text": "The practical benefits of the Polar HD, at a glance."
+        "text": "The practical benefits of the Polar HD, at a glance.",
+        "image_ratio": "square",
+        "columns": "2"
       }
     },
     "tso_specs": {
@@ -437,18 +440,19 @@
         "eyebrow": "Good to know",
         "heading": "Polar HD questions, answered.",
         "text": "Quick answers to common questions about the Polar HD.",
-        "open_first": true
+        "open_first": true,
+        "layout": "split"
       }
     },
     "shipping_bino": {
       "type": "rich-text",
-      "disabled": true,
       "blocks": {
         "c": {
           "type": "caption",
           "settings": {
-            "text": "Delivery",
-            "text_style": "caption-with-letter-spacing"
+            "caption": "Add a tagline",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
           }
         },
         "h": {
@@ -470,6 +474,7 @@
         "h",
         "t"
       ],
+      "disabled": true,
       "settings": {
         "desktop_content_position": "center",
         "content_alignment": "center",
@@ -481,13 +486,13 @@
     },
     "reviews_bino": {
       "type": "rich-text",
-      "disabled": true,
       "blocks": {
         "c": {
           "type": "caption",
           "settings": {
-            "text": "Reviews",
-            "text_style": "caption-with-letter-spacing"
+            "caption": "Add a tagline",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
           }
         },
         "h": {
@@ -509,6 +514,7 @@
         "h",
         "t"
       ],
+      "disabled": true,
       "settings": {
         "desktop_content_position": "center",
         "content_alignment": "center",
@@ -524,8 +530,8 @@
         "collection": "binoculars",
         "eyebrow": "Explore the full range",
         "title": "More ways to see.",
-        "link_label": "View all binoculars",
         "heading_size": "h2",
+        "link_label": "View all binoculars",
         "color_scheme": "scheme-1",
         "padding_top": 48,
         "padding_bottom": 56
